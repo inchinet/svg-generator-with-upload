@@ -1,0 +1,5 @@
+{
+  "name": "SVG Generator",
+  "description": "描述物體、圖示或場景，我們將其渲染為向量藝術。",
+  "requestFramePermissions": []
+}
